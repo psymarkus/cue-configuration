@@ -1,4 +1,5 @@
-# cue-configuration
+# Cue Configuration Model
+
 A Cue Configuration model for the Salience of Cues in Representational Scaffolding
 
 
