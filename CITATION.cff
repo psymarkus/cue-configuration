@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: Cue Configuration Model
+message: >-
+  If you refer to this theory, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Markus
+    family-names: Gödker
+    email: m.goedker@lmu.de
+    affiliation: LMU Munich
+    orcid: 'https://orcid.org/0000-0002-8255-8088'
+  - given-names: Olga
+    family-names: Chernikova
+  - given-names: Constanze
+    family-names: Richters
+  - given-names: Matthias
+    family-names: Stadler
+  - given-names: Doris
+    family-names: Holzberger
+  - given-names: Frank
+    family-names: Fischer
+repository-code: 'https://github.com/psymarkus/cue-configuration'
+license: CC-BY-NC-SA-4.0
+version: 0.1.0
